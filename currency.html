@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convertor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Currency ExChanger</h1>
+    <form>
+        <!--From Currency-->
+        <label for="from">From:</label>
+        <select id="from">
+            <option value="USD">USD</option>
+            <option value="AED">AED</option>
+            <option value="INR">INR</option>
+            <option value="CZK">CZK</option>
+            <option value="BOB">BOB</option>
+            <option value="CAD">CAD</option>
+            <option value="EUR">EUR</option>
+            <option value="KWD">KWD</option>
+            <option value="OMR">OMR</option>
+        </select>
+        <!--To Currency-->
+        <label for="to">To:</label>
+        <select id="to">
+            <option value="INR">INR</option>
+            <option value="USD">USD</option>
+            <option value="AED">AED</option>
+            <option value="CZK">CZK</option>
+            <option value="BOB">BOB</option>
+            <option value="CAD">CAD</option>
+            <option value="EUR">EUR</option>
+            <option value="KWD">KWD</option>
+            <option value="OMR">OMR</option>
+        </select>
+        <br><br>
+        <label for="amount">Amount to be converted:</label>
+        <input type="text" id="amount">
+        <br><br>
+        <button type="button" id="convert"><b>Convert</b></button>
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

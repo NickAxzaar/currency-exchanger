@@ -1,0 +1,84 @@
+:root {
+    --accent: #6dd3f5;
+    /* light cyan */
+    --accent-2: #7b61ff;
+    /* soft purple */
+    --glass-bg: rgba(255, 255, 255, 0.06);
+    --glass-border: rgba(255, 255, 255, 0.18);
+    --text: rgba(255, 255, 255, 0.95);
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: var(--text);
+    background: radial-gradient(ellipse at top right, rgba(123, 97, 255, 0.18), transparent 20%),
+        radial-gradient(ellipse at bottom left, rgba(109, 211, 245, 0.12), transparent 18%),
+        linear-gradient(135deg, #0f1724 0%, #071023 100%);
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+}
+
+/* frosted container */
+form {
+    width: 100%;
+    max-width: 420px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 28px 26px;
+}
+
+
+select,
+input {
+    width: 40%;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text);
+    outline: none;
+    box-shadow: 0 2px 8px rgba(3, 8, 30, 0.4) inset;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+option {
+    background: rgba(0, 0, 0, 0.692);
+}
+
+select:focus,
+input {
+    border-color: rgba(123, 97, 255, 0.9);
+    box-shadow: 0 6px 30px rgba(123, 97, 255, 0.08);
+}
+
+/* Button */
+button#convert {
+    width: 100%;
+    padding: 12px 14px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    border: none;
+    border-radius: 10px;
+}
+
+button#convert:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(123, 97, 255, 0.14);
+}
+
+button#convert:active {
+    transform: translateY(-1px);
+}
+
+/* mobile responsive */
+@media (max-width:420px) {
+    form {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+}
